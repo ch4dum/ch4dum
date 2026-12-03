@@ -23,7 +23,7 @@ My work spans AI agents, RAG, natural language-to-SQL (NL2SQL), computer vision,
       <b>NL2SQL Agent</b><br>
       <sub>CSI Group · Senior Project</sub><br><br>
       LangGraph agent that turns business questions into SQL over Microsoft Dynamics 365, with an execution-guided self-correction loop.
-      <b>97% execution accuracy</b> on a 125-question enterprise benchmark.
+      <b>97% execution accuracy on single-domain queries</b> (78% avg. across 4 test sets incl. robustness) on a 125-question enterprise benchmark.
       <br><br>
     </td>
     <td width="50%" valign="top" align="left">
@@ -55,38 +55,42 @@ My work spans AI agents, RAG, natural language-to-SQL (NL2SQL), computer vision,
 <br/><br/>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=12&letterSpacing=3px&duration=1&pause=100000&repeat=false&color=8B949E&center=true&vCenter=true&width=220&height=20&lines=TECH+STACK" /><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=12&letterSpacing=3px&duration=1&pause=100000&repeat=false&color=656D76&center=true&vCenter=true&width=220&height=20&lines=TECH+STACK" alt="Tech stack" /></picture>
 
-<h6>LLM &amp; AI</h6>
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/langchain/8b949e" /><img src="https://cdn.simpleicons.org/langchain/656d76" height="22" alt="LangChain" title="LangChain" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pytorch/8b949e" /><img src="https://cdn.simpleicons.org/pytorch/656d76" height="22" alt="PyTorch" title="PyTorch" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/tensorflow/8b949e" /><img src="https://cdn.simpleicons.org/tensorflow/656d76" height="22" alt="TensorFlow" title="TensorFlow" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/opencv/8b949e" /><img src="https://cdn.simpleicons.org/opencv/656d76" height="22" alt="OpenCV" title="OpenCV" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ultralytics/8b949e" /><img src="https://cdn.simpleicons.org/ultralytics/656d76" height="22" alt="YOLO (Ultralytics)" title="YOLO (Ultralytics)" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LangGraph-21262D?style=flat-square" /><img src="https://img.shields.io/badge/LangGraph-EAEEF2?style=flat-square" alt="LangGraph" title="LangGraph" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RAG-21262D?style=flat-square" /><img src="https://img.shields.io/badge/RAG-EAEEF2?style=flat-square" alt="RAG" title="RAG" /></picture>
-</p>
-<h6>Backend &amp; Data</h6>
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/fastapi/8b949e" /><img src="https://cdn.simpleicons.org/fastapi/656d76" height="22" alt="FastAPI" title="FastAPI" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/postgresql/8b949e" /><img src="https://cdn.simpleicons.org/postgresql/656d76" height="22" alt="PostgreSQL" title="PostgreSQL" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/supabase/8b949e" /><img src="https://cdn.simpleicons.org/supabase/656d76" height="22" alt="Supabase" title="Supabase" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/8b949e" /><img src="https://cdn.simpleicons.org/docker/656d76" height="22" alt="Docker" title="Docker" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/8b949e" /><img src="https://cdn.simpleicons.org/pandas/656d76" height="22" alt="Pandas" title="Pandas" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/scikitlearn/8b949e" /><img src="https://cdn.simpleicons.org/scikitlearn/656d76" height="22" alt="scikit-learn" title="scikit-learn" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/streamlit/8b949e" /><img src="https://cdn.simpleicons.org/streamlit/656d76" height="22" alt="Streamlit" title="Streamlit" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Power_BI-21262D?style=flat-square" /><img src="https://img.shields.io/badge/Power_BI-EAEEF2?style=flat-square" alt="Power BI" title="Power BI" /></picture>
-</p>
-<h6>Languages &amp; Tools</h6>
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/8b949e" /><img src="https://cdn.simpleicons.org/python/656d76" height="22" alt="Python" title="Python" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cplusplus/8b949e" /><img src="https://cdn.simpleicons.org/cplusplus/656d76" height="22" alt="C++" title="C++" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/8b949e" /><img src="https://cdn.simpleicons.org/javascript/656d76" height="22" alt="JavaScript" title="JavaScript" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/8b949e" /><img src="https://cdn.simpleicons.org/react/656d76" height="22" alt="React" title="React" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ros/8b949e" /><img src="https://cdn.simpleicons.org/ros/656d76" height="22" alt="ROS 2" title="ROS 2" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/8b949e" /><img src="https://cdn.simpleicons.org/git/656d76" height="22" alt="Git" title="Git" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQL-21262D?style=flat-square" /><img src="https://img.shields.io/badge/SQL-EAEEF2?style=flat-square" alt="SQL" title="SQL" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%23-21262D?style=flat-square" /><img src="https://img.shields.io/badge/C%23-EAEEF2?style=flat-square" alt="C#" title="C#" /></picture>
-</p>
+<table align="center">
+  <tr>
+    <td width="270" valign="top" align="center"><div align="center">
+      <h6>LLM &amp; AI</h6>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LangGraph-21262D?style=flat-square&logo=langgraph&logoColor=58a6ff" /><img src="https://img.shields.io/badge/LangGraph-EAEEF2?style=flat-square&logo=langgraph&logoColor=0969da" alt="LangGraph" title="LangGraph" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LangChain-21262D?style=flat-square&logo=langchain&logoColor=58a6ff" /><img src="https://img.shields.io/badge/LangChain-EAEEF2?style=flat-square&logo=langchain&logoColor=0969da" alt="LangChain" title="LangChain" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://custom-icon-badges.demolab.com/badge/RAG-21262D?style=flat-square&logo=search&logoSource=feather&logoColor=58a6ff" /><img src="https://custom-icon-badges.demolab.com/badge/RAG-EAEEF2?style=flat-square&logo=search&logoSource=feather&logoColor=0969da" alt="RAG" title="RAG" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PyTorch-21262D?style=flat-square&logo=pytorch&logoColor=58a6ff" /><img src="https://img.shields.io/badge/PyTorch-EAEEF2?style=flat-square&logo=pytorch&logoColor=0969da" alt="PyTorch" title="PyTorch" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TensorFlow-21262D?style=flat-square&logo=tensorflow&logoColor=58a6ff" /><img src="https://img.shields.io/badge/TensorFlow-EAEEF2?style=flat-square&logo=tensorflow&logoColor=0969da" alt="TensorFlow" title="TensorFlow" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/OpenCV-21262D?style=flat-square&logo=opencv&logoColor=58a6ff" /><img src="https://img.shields.io/badge/OpenCV-EAEEF2?style=flat-square&logo=opencv&logoColor=0969da" alt="OpenCV" title="OpenCV" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/YOLO-21262D?style=flat-square&logo=ultralytics&logoColor=58a6ff" /><img src="https://img.shields.io/badge/YOLO-EAEEF2?style=flat-square&logo=ultralytics&logoColor=0969da" alt="YOLO (Ultralytics)" title="YOLO (Ultralytics)" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/scikit--learn-21262D?style=flat-square&logo=scikitlearn&logoColor=58a6ff" /><img src="https://img.shields.io/badge/scikit--learn-EAEEF2?style=flat-square&logo=scikitlearn&logoColor=0969da" alt="scikit-learn" title="scikit-learn" /></picture><br>
+    </div></td>
+    <td width="270" valign="top" align="center"><div align="center">
+      <h6>Backend &amp; Data</h6>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/FastAPI-21262D?style=flat-square&logo=fastapi&logoColor=58a6ff" /><img src="https://img.shields.io/badge/FastAPI-EAEEF2?style=flat-square&logo=fastapi&logoColor=0969da" alt="FastAPI" title="FastAPI" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&logo=postgresql&logoColor=58a6ff" /><img src="https://img.shields.io/badge/PostgreSQL-EAEEF2?style=flat-square&logo=postgresql&logoColor=0969da" alt="PostgreSQL" title="PostgreSQL" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Supabase-21262D?style=flat-square&logo=supabase&logoColor=58a6ff" /><img src="https://img.shields.io/badge/Supabase-EAEEF2?style=flat-square&logo=supabase&logoColor=0969da" alt="Supabase" title="Supabase" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Docker-21262D?style=flat-square&logo=docker&logoColor=58a6ff" /><img src="https://img.shields.io/badge/Docker-EAEEF2?style=flat-square&logo=docker&logoColor=0969da" alt="Docker" title="Docker" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Pandas-21262D?style=flat-square&logo=pandas&logoColor=58a6ff" /><img src="https://img.shields.io/badge/Pandas-EAEEF2?style=flat-square&logo=pandas&logoColor=0969da" alt="Pandas" title="Pandas" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Streamlit-21262D?style=flat-square&logo=streamlit&logoColor=58a6ff" /><img src="https://img.shields.io/badge/Streamlit-EAEEF2?style=flat-square&logo=streamlit&logoColor=0969da" alt="Streamlit" title="Streamlit" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://custom-icon-badges.demolab.com/badge/Power_BI-21262D?style=flat-square&logo=bar-chart-2&logoSource=feather&logoColor=58a6ff" /><img src="https://custom-icon-badges.demolab.com/badge/Power_BI-EAEEF2?style=flat-square&logo=bar-chart-2&logoSource=feather&logoColor=0969da" alt="Power BI" title="Power BI" /></picture><br>
+    </div></td>
+    <td width="270" valign="top" align="center"><div align="center">
+      <h6>Languages &amp; Tools</h6>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-21262D?style=flat-square&logo=python&logoColor=58a6ff" /><img src="https://img.shields.io/badge/Python-EAEEF2?style=flat-square&logo=python&logoColor=0969da" alt="Python" title="Python" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://custom-icon-badges.demolab.com/badge/SQL-21262D?style=flat-square&logo=database&logoSource=feather&logoColor=58a6ff" /><img src="https://custom-icon-badges.demolab.com/badge/SQL-EAEEF2?style=flat-square&logo=database&logoSource=feather&logoColor=0969da" alt="SQL" title="SQL" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%2B%2B-21262D?style=flat-square&logo=cplusplus&logoColor=58a6ff" /><img src="https://img.shields.io/badge/C%2B%2B-EAEEF2?style=flat-square&logo=cplusplus&logoColor=0969da" alt="C++" title="C++" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-21262D?style=flat-square&logo=javascript&logoColor=58a6ff" /><img src="https://img.shields.io/badge/JavaScript-EAEEF2?style=flat-square&logo=javascript&logoColor=0969da" alt="JavaScript" title="JavaScript" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TypeScript-21262D?style=flat-square&logo=typescript&logoColor=58a6ff" /><img src="https://img.shields.io/badge/TypeScript-EAEEF2?style=flat-square&logo=typescript&logoColor=0969da" alt="TypeScript" title="TypeScript" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/React-21262D?style=flat-square&logo=react&logoColor=58a6ff" /><img src="https://img.shields.io/badge/React-EAEEF2?style=flat-square&logo=react&logoColor=0969da" alt="React" title="React" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ROS_2-21262D?style=flat-square&logo=ros&logoColor=58a6ff" /><img src="https://img.shields.io/badge/ROS_2-EAEEF2?style=flat-square&logo=ros&logoColor=0969da" alt="ROS 2" title="ROS 2" /></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-21262D?style=flat-square&logo=git&logoColor=58a6ff" /><img src="https://img.shields.io/badge/Git-EAEEF2?style=flat-square&logo=git&logoColor=0969da" alt="Git" title="Git" /></picture><br>
+    </div></td>
+  </tr>
+</table>
 
 <br/>
 
